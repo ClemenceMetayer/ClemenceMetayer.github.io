@@ -37,7 +37,7 @@ sections:
         - **April 2026** — **Personalized Cancer Chronotherapy Conference** (Chicago University, Paris center)
         - **May 2025** — **Workshop ”Towards Personalized Cancer Chronotherapy”** (Chicago University, Paris center)
         - **May 2024** — **Workshop ”Towards Personalized Cancer Chronotherapy”** (Chicago University, Paris center)
-        - **April 2024** — **Workshop ”Mathematical and numerical tools for Oncology”** (Oncolille Institue, Lille, France)
+        - **April 2024** — **Workshop ”Mathematical and numerical tools for Oncology”** (Oncolille Institute, Lille, France)
         - **October 2023** — **Workshop ”MC2D : Mathematical Challenges in Modelling Cancer Dynamics”** (Sorbonne Université, Paris)
         - **April 2023** — **Workshop ”Towards Personalized Cancer Chronotherapy”** (Chicago University, Paris center)
     design:
