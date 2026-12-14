@@ -23,7 +23,7 @@ sections:
     content:
       title: Supervision
       text: |-
-        - **May - August 2026** — **Stefan Kassem** — Co-supervision of Master's 1 internship: *Comparison of model learning methods on noisy, missing, and multi-condition data.*
+        - **May - August 2026** — **Stefan Kassem** — Co-supervision of Master's 1 internship: *Benchmark of the BaSIC model learning algorithm on perturbed scenarios.*
     design:
       columns: '1'
   - block: resume-awards
